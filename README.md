@@ -1,7 +1,5 @@
 ## Hello! I'm Josh Rupprecht
 
-# Hi 👋, I'm Josh Rupprecht
-
 I'm an independent software developer with **five years of experience in the professional MSP space**, now looking to bring my infrastructure, troubleshooting, and client-facing background into full-time **software and web development**.
 
 I thrive on **programming and complex problem-solving**—whether that means architecting full-stack web applications from scratch, integrating LLM APIs, or automating workflows with Python and JavaScript. Having spent years collaborating across fast-paced technical teams, leading daily standups, and advising executives on technology strategy, I bring both **strong team communication** and the ability to **step into leadership roles** when projects need clear direction.
